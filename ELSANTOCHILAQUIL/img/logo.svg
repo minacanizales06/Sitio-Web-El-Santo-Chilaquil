@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d60000" />
+      <stop offset="100%" stop-color="#0a8f38" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="92" fill="url(#g)" />
+  <circle cx="100" cy="100" r="70" fill="#fff" />
+  <path d="M50 115 C80 50, 120 50, 150 115 C120 145, 80 145, 50 115 Z" fill="#0a8f38" />
+  <text x="100" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#111">SANTO</text>
+</svg>
